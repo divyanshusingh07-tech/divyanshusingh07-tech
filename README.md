@@ -1,6 +1,6 @@
 # Hi there, I'm Divyanshu Singh 👋
 
-**B.Tech Computer Science & Engineering student at Chandigarh University, Lucknow Campus.**  
+**B.Tech Computer Science & Engineering student at Chandigarh University, Lucknow Campus.**
 Focused on building strong fundamentals in **programming, Data Structures & Algorithms, and AI/ML**.
 
 ---
@@ -18,7 +18,7 @@ Focused on building strong fundamentals in **programming, Data Structures & Algo
 
 | Category | Tools & Languages |
 | :--- | :--- |
-| **Languages** | `C` · `Python` · `SQL` |
+| **Languages** | ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) · `SQL` |
 | **Core Focus** | `Data Structures & Algorithms` · `AI / ML` |
 | **Dev Setup** | `Git` · `GitHub` · `VS Code` · `Ubuntu (WSL 2)` |
 | **Design** | `Canva` · `Figma` |
@@ -29,13 +29,3 @@ Focused on building strong fundamentals in **programming, Data Structures & Algo
 - Advancing **Data Structures & Algorithms** problem-solving
 - Building hands-on projects in **Python** & **C**
 - Strengthening foundations in **SQL** and **Machine Learning**
-
----
-
-### 📫 Connect with Me
-- 📧 Email: **ajjudivyanshusingh2006@gmail.com**
-- 💻 GitHub: **@divyanshusingh07-tech**
-
----
-
-> *"Consistency beats intensity."*
