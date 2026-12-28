@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi there, I'm Divyanshu Singh 👋
 
-<!--
-**divyanshusingh07-tech/divyanshusingh07-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech Computer Science & Engineering student at Chandigarh University, Lucknow Campus.**  
+Focused on building strong fundamentals in **programming, Data Structures & Algorithms, and AI/ML**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🎓 Pursuing **B.Tech CSE (Core)** at CU Lucknow
+- 💻 Practicing problem-solving on **LeetCode** and **HackerRank**
+- 🧠 Exploring **Artificial Intelligence & Machine Learning**
+- 🛠️ Working in **Windows + Ubuntu (WSL 2)** with **VS Code** & **Git**
+- 🎯 Aiming for **Software Engineering / AI-ML** roles
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+| Category | Tools & Languages |
+| :--- | :--- |
+| **Languages** | `C` · `Python` · `SQL` |
+| **Core Focus** | `Data Structures & Algorithms` · `AI / ML` |
+| **Dev Setup** | `Git` · `GitHub` · `VS Code` · `Ubuntu (WSL 2)` |
+| **Design** | `Canva` · `Figma` |
+
+---
+
+### 📌 Currently Learning
+- Advancing **Data Structures & Algorithms** problem-solving
+- Building hands-on projects in **Python** & **C**
+- Strengthening foundations in **SQL** and **Machine Learning**
+
+---
+
+### 📫 Connect with Me
+- 📧 Email: **ajjudivyanshusingh2006@gmail.com**
+- 💻 GitHub: **@divyanshusingh07-tech**
+
+---
+
+> *"Consistency beats intensity."*
